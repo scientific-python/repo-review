@@ -148,6 +148,7 @@ minversion = "9.0"
 addopts = ["-ra", "--import-mode=importlib"]
 strict = true
 log_level = "INFO"
+asyncio_default_fixture_loop_scope = "function"
 filterwarnings = [
   "error",
   "ignore:os.path.commonprefix\\(\\) is deprecated\\. Use os.path.commonpath\\(\\) for longest path prefix\\.:DeprecationWarning:pygments.*",
