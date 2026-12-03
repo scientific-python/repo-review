@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-__lazy_modules__ = [f"{__spec__.parent}.fixtures", "importlib", "importlib.metadata"]
+__lazy_modules__ = {"importlib.metadata", f"{__spec__.parent}.fixtures"}
 
 import importlib.metadata
 from typing import Any, Protocol

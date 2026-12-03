@@ -4,7 +4,7 @@ This accesses the schema for repo-review's tool section.
 
 from __future__ import annotations
 
-__lazy_modules__ = [f"{__spec__.parent}.resources", "json", "typing"]
+__lazy_modules__ = {"json", "typing", f"{__spec__.parent}.resources"}
 
 import json
 from typing import Any

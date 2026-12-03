@@ -2,17 +2,17 @@ from __future__ import annotations
 
 import logging
 
-__lazy_modules__ = [
-    "collections",
+__lazy_modules__ = {
     "collections.abc",
     "copy",
-    f"{__spec__.parent}.checks",
-    f"{__spec__.parent}.families",
-    f"{__spec__.parent}.fixtures",
     "graphlib",
     "textwrap",
     "warnings",
-]
+    f"{__spec__.parent}.checks",
+    f"{__spec__.parent}.families",
+    f"{__spec__.parent}.fixtures",
+    f"{__spec__.parent}.ghpath",
+}
 
 import copy
 import dataclasses

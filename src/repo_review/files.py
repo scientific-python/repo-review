@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+__lazy_modules__ = {"asyncio", "importlib.metadata", f"{__spec__.parent}._timer"}
+
 import asyncio
 import importlib.metadata
 import logging
