@@ -1,17 +1,18 @@
 from __future__ import annotations
 
-__lazy_modules__ = [
+__lazy_modules__ = {
     "argparse",
-    "importlib",
+    "asyncio",
     "importlib.metadata",
     "importlib.util",
     "itertools",
     "json",
     "logging",
-    "os",
     "pathlib",
+    "repo_review",
     "repo_review.checks",
     "repo_review.families",
+    "repo_review.files",
     "repo_review.ghpath",
     "repo_review.html",
     "repo_review.processor",
@@ -23,11 +24,8 @@ __lazy_modules__ = [
     "rich.terminal_theme",
     "rich.text",
     "rich.tree",
-    "sys",
-    "typing",
-    "urllib",
     "urllib.error",
-]
+}
 
 import argparse
 import asyncio

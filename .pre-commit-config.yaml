@@ -68,6 +68,13 @@ repos:
     hooks:
       - id: shellcheck
 
+  - repo: https://github.com/henryiii/flake8-lazy
+    rev: 7f268b3b3aaf7feca756ca610e37971382976365 # frozen: v0.11.0
+    hooks:
+      - id: flake8-lazy
+        args: [--apply=set]
+        files: ^src/repo_review/
+
   - repo: local
     hooks:
       - id: disallow-caps

@@ -1,12 +1,11 @@
 from __future__ import annotations
 
-__lazy_modules__ = [
-    "builtins",
-    f"{__spec__.parent}.families",
-    f"{__spec__.parent}.processor",
+__lazy_modules__ = {
     "functools",
     "io",
-]
+    f"{__spec__.parent}.families",
+    f"{__spec__.parent}.processor",
+}
 
 import builtins
 import functools

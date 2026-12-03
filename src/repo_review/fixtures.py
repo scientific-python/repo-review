@@ -1,13 +1,12 @@
 from __future__ import annotations
 
-__lazy_modules__ = [
-    "tomllib",
-    f"{__spec__.parent}.ghpath",
+__lazy_modules__ = {
     "graphlib",
-    "importlib",
     "importlib.metadata",
     "inspect",
-]
+    "tomllib",
+    f"{__spec__.parent}.ghpath",
+}
 
 import graphlib
 import importlib.metadata

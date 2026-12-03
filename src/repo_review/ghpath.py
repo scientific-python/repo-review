@@ -4,14 +4,7 @@
 
 from __future__ import annotations
 
-__lazy_modules__ = [
-    f"{__spec__.parent}._timer",
-    "fnmatch",
-    "io",
-    "json",
-    "sys",
-    "typing",
-]
+__lazy_modules__ = {"fnmatch", "io", "json", f"{__spec__.parent}._timer"}
 
 import dataclasses
 import fnmatch
